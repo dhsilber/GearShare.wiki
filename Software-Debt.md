@@ -1,0 +1,1 @@
+2019-06-07 `@WebMvcTest` annotation invoked with `secure` parameter, which turns out to be deprecated in favor of "Spring Security's testing support", per https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/test/autoconfigure/web/servlet/WebMvcTest.html 
